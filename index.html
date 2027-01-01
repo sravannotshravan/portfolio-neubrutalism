@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="Robotics, machine learning and XR engineer. B.Tech CSE (AI &amp; Robotics) student at VIT Chennai. See my robots, vision models and software projects.">
+<meta name="description" content="Robotics, machine learning and XR engineer. B.Tech CSE (AI &amp; Robotics) student at VIT Chennai. See my robots, local AI agents and software projects.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f2c230">
 <meta name="robots" content="index,follow">
@@ -79,7 +79,7 @@ nav b{font:800 1.25rem var(--display);letter-spacing:.02em}
 nav ul{display:flex;gap:clamp(14px,3vw,32px);list-style:none;padding:0;font-weight:500;font-size:.95rem}
 nav ul a{text-decoration:none;color:var(--steel)}
 nav ul a:hover{color:var(--cobalt)}
-@media(max-width:560px){nav ul li:nth-child(n+4){display:none}}
+@media(max-width:560px){nav ul li:nth-child(n+4):not(:last-child){display:none}}
 
 /* hero */
 .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:var(--gutter);align-items:center;min-height:calc(100svh - 56px);padding-block:48px}
@@ -212,6 +212,7 @@ nav{background:var(--hazard);border-bottom:var(--bw) solid var(--bc);backdrop-fi
 nav b{background:#000;color:var(--hazard);padding:2px 10px;border-radius:var(--r)}
 nav ul a{color:#000;font-weight:700;padding:4px 10px;border:var(--bw) solid transparent;border-radius:999px}
 nav ul a:hover{background:#fff;border-color:#000;color:#000}
+@media(max-width:560px){nav ul{gap:2px;align-items:center}nav ul a{padding:4px 7px}}
 section{border-top:var(--bw) solid var(--bc)}
 .btn{border:var(--bw) solid var(--bc);border-radius:var(--r);box-shadow:var(--sh);background:var(--hazard);color:#000;transition:transform .12s,box-shadow .12s}
 .btn.solid{background:var(--cobalt);color:#fff}
@@ -369,10 +370,14 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
 .feat2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,3vw,40px);margin-bottom:clamp(44px,6vw,80px)}
 .fcard{display:flex;flex-direction:column;border:var(--bw) solid var(--bc);border-radius:var(--r);box-shadow:9px 9px 0 var(--bc);overflow:hidden;color:#000;transition:transform .14s,box-shadow .14s}
 .fcard:hover{transform:translate(-3px,-3px);box-shadow:12px 12px 0 var(--bc)}
-.f-agri{background:var(--lilac)}.f-charcha{background:var(--mint)}
+.f-agri{background:var(--lilac)}.f-juno{background:var(--mint)}
 .fcard .fimg{aspect-ratio:4/3;overflow:hidden;border-bottom:var(--bw) solid var(--bc);background:#fff}
 .fcard .fimg img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;transition:transform .8s cubic-bezier(.2,.7,.1,1)}
-.f-charcha .fimg img{object-position:0 0}
+.f-juno .fimg{aspect-ratio:auto;background:#0f1f22}
+.f-juno .demo{display:block;aspect-ratio:16/9;overflow:hidden}
+.f-juno .strip{aspect-ratio:1240/246;overflow:hidden;border-top:var(--bw) solid var(--bc)}
+.f-juno .feats li::before{background:var(--hazard)}
+.f-juno .strip img,.fcard.f-juno:hover .strip img{width:150%;height:auto;max-width:none;transform:none}
 .fcard:hover .fimg img{transform:scale(1.04)}
 .fcard .fbody{display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,32px);flex:1}
 .fcard h3{font:900 clamp(2.4rem,4.4vw,3.6rem)/.92 var(--display);text-transform:uppercase;color:#000}
@@ -474,7 +479,7 @@ button.btn{font:inherit;font-weight:700;color:#000;cursor:pointer}
 <header class="wrap hero">
   <div>
     <h1><span>Sravan</span><span class="k">Kowsik</span><span>Gonuguntla</span></h1>
-    <p class="lede">I build robots, vision models and immersive software, and ship the tools people actually use.</p>
+    <p class="lede">I build robots, local AI agents and immersive software, and ship the tools people actually use.</p>
     <div class="cta">
       <a class="btn solid" href="#work">See the robots</a>
       <button type="button" class="btn" data-mail>Email me</button>
@@ -508,13 +513,13 @@ button.btn{font:inherit;font-weight:700;color:#000;cursor:pointer}
   </aside>
 </div>
 </header>
-<div class="marq" aria-hidden="true"><div><span>Robotics</span><span><i>&#9670;</i></span><span>Computer vision</span><span><i>&#9670;</i></span><span>PyTorch</span><span><i>&#9670;</i></span><span>LangChain</span><span><i>&#9670;</i></span><span>RAG</span><span><i>&#9670;</i></span><span>ROS2</span><span><i>&#9670;</i></span><span>Unreal Engine 5</span><span><i>&#9670;</i></span><span>Unity</span><span><i>&#9670;</i></span><span>Three.js</span><span><i>&#9670;</i></span><span>React</span><span><i>&#9670;</i></span><span>Rust</span><span><i>&#9670;</i></span><span>AWS</span><span><i>&#9670;</i></span><span>Kubernetes</span><span><i>&#9670;</i></span><span>Arduino</span><span><i>&#9670;</i></span><span>Raspberry Pi</span><span><i>&#9670;</i></span><span>Robotics</span><span><i>&#9670;</i></span><span>Computer vision</span><span><i>&#9670;</i></span><span>PyTorch</span><span><i>&#9670;</i></span><span>LangChain</span><span><i>&#9670;</i></span><span>RAG</span><span><i>&#9670;</i></span><span>ROS2</span><span><i>&#9670;</i></span><span>Unreal Engine 5</span><span><i>&#9670;</i></span><span>Unity</span><span><i>&#9670;</i></span><span>Three.js</span><span><i>&#9670;</i></span><span>React</span><span><i>&#9670;</i></span><span>Rust</span><span><i>&#9670;</i></span><span>AWS</span><span><i>&#9670;</i></span><span>Kubernetes</span><span><i>&#9670;</i></span><span>Arduino</span><span><i>&#9670;</i></span><span>Raspberry Pi</span><span><i>&#9670;</i></span></div></div>
+<div class="marq" aria-hidden="true"><div><span>Robotics</span><span><i>&#9670;</i></span><span>Computer vision</span><span><i>&#9670;</i></span><span>PyTorch</span><span><i>&#9670;</i></span><span>Local LLMs</span><span><i>&#9670;</i></span><span>LangChain</span><span><i>&#9670;</i></span><span>RAG</span><span><i>&#9670;</i></span><span>ROS2</span><span><i>&#9670;</i></span><span>Unreal Engine 5</span><span><i>&#9670;</i></span><span>Unity</span><span><i>&#9670;</i></span><span>Three.js</span><span><i>&#9670;</i></span><span>React</span><span><i>&#9670;</i></span><span>Rust</span><span><i>&#9670;</i></span><span>AWS</span><span><i>&#9670;</i></span><span>Kubernetes</span><span><i>&#9670;</i></span><span>Arduino</span><span><i>&#9670;</i></span><span>Raspberry Pi</span><span><i>&#9670;</i></span><span>Robotics</span><span><i>&#9670;</i></span><span>Computer vision</span><span><i>&#9670;</i></span><span>PyTorch</span><span><i>&#9670;</i></span><span>Local LLMs</span><span><i>&#9670;</i></span><span>LangChain</span><span><i>&#9670;</i></span><span>RAG</span><span><i>&#9670;</i></span><span>ROS2</span><span><i>&#9670;</i></span><span>Unreal Engine 5</span><span><i>&#9670;</i></span><span>Unity</span><span><i>&#9670;</i></span><span>Three.js</span><span><i>&#9670;</i></span><span>React</span><span><i>&#9670;</i></span><span>Rust</span><span><i>&#9670;</i></span><span>AWS</span><span><i>&#9670;</i></span><span>Kubernetes</span><span><i>&#9670;</i></span><span>Arduino</span><span><i>&#9670;</i></span><span>Raspberry Pi</span><span><i>&#9670;</i></span></div></div>
 
 <section id="about"><div class="wrap about">
   <figure class="photo"><img src="portrait.jpg" width="800" height="1000" alt="Sravan Kowsik Gonuguntla in a navy blazer, arms crossed" loading="lazy"></figure>
   <div class="copy">
     <h2>Software that moves things</h2>
-    <p>I'm a B.Tech student in Computer Science (AI &amp; Robotics) at VIT Chennai. My work runs from motor control on an Arduino to fine-tuned vision models, AR showrooms and full-stack apps on AWS.</p>
+    <p>I'm a B.Tech student in Computer Science (AI &amp; Robotics) at VIT Chennai. My work runs from motor control on an Arduino to AI agents that run on a laptop, vision models, AR showrooms and full-stack apps on AWS.</p>
     <p>I lead design and engineering teams, and I like projects that end in something running in front of real people.</p>
     <div class="stats">
       <div><b>1000+</b><span>students use the FFCS Planner I led</span></div>
@@ -537,19 +542,24 @@ button.btn{font:inherit;font-weight:700;color:#000;cursor:pointer}
         <ul class="feats"><li>On-board plant disease detection</li><li>Guided plant inspection</li><li>Live web dashboard</li><li>Android companion app</li><li>Role-based accounts</li></ul>
       </div>
     </article>
-    <article class="fcard f-charcha">
-      <div class="fimg"><img src="charcha.jpg" width="1400" height="734" alt="CharchaNotes showing a meeting transcript with speakers beside an AI summary with key points" loading="lazy"></div>
+    <article class="fcard f-juno">
+      <div class="fimg"><a class="demo" href="https://github.com/sravannotshravan/juno/blob/HEAD/docs/juno-demo.mp4" target="_blank" rel="noopener" aria-label="Watch the Juno demo video"><img src="juno.jpg" width="1280" height="720" alt="Juno playing a song in the laptop's browser while the phone app shows each step" loading="lazy"></a><div class="strip"><img src="juno-animations.jpg" width="1860" height="960" alt="Juno's star animations for loading the model, listening, browsing the web and using the computer" loading="lazy"></div></div>
       <div class="fbody">
-        <span class="pat">Featured project</span>
-        <h3>CharchaNotes</h3>
-        <p>A local-first meeting notes app. It transcribes recordings, identifies speakers and writes a structured summary with a local Qwen model. Nothing is sent to a hosted AI service.</p>
-        <ul class="tags"><li>FastAPI</li><li>whisper.cpp</li><li>pyannote</li><li>llama.cpp</li><li>React</li><li>Docker</li></ul>
-        <a class="btn solid" href="https://github.com/sravannotshravan/meeting-summarizer" target="_blank" rel="noopener" style="align-self:flex-start">View on GitHub</a>
+        <span class="pat">Newest project</span>
+        <h3>Juno</h3>
+        <p>A private AI assistant that runs on my own laptop and that I steer from my phone. Every model is local, on an 8 GB graphics card.</p>
+        <ul class="feats"><li>Uses the laptop's screen by voice or text</li><li>Solved 12 of 12 tasks in its own test bench with Qwen4-35B</li><li>Asks twice before payments, deleting or sending</li><li>Android app over an encrypted link, with no open ports</li></ul>
+        <ul class="tags"><li>Python</li><li>Local LLMs</li><li>llama.cpp</li><li>ComfyUI</li><li>Android</li><li>Linux</li></ul>
+        <div class="cta" style="margin-top:8px"><a class="btn solid" href="https://github.com/sravannotshravan/juno" target="_blank" rel="noopener">View on GitHub</a><a class="btn" href="https://github.com/sravannotshravan/juno/blob/HEAD/docs/juno-demo.mp4" target="_blank" rel="noopener">Watch the demo</a></div>
       </div>
     </article>
   </div>
   <h3 class="more-h">More projects</h3>
   <div class="proj">
+    <details>
+      <summary><h3>CharchaNotes</h3><span class="plus" aria-hidden="true"></span></summary>
+      <div class="body pic"><div><p>A local-first meeting notes app. It transcribes recordings, identifies speakers and writes a structured summary with a local Qwen model. Nothing is sent to a hosted AI service.</p><ul class="tags"><li>FastAPI</li><li>whisper.cpp</li><li>pyannote</li><li>llama.cpp</li><li>React</li><li>Docker</li></ul><a class="gl" href="https://github.com/sravannotshravan/meeting-summarizer" target="_blank" rel="noopener">View on GitHub</a></div><a class="shot" href="https://github.com/sravannotshravan/meeting-summarizer" target="_blank" rel="noopener"><img src="charcha.jpg" width="1400" height="734" alt="CharchaNotes showing a meeting transcript with speakers beside an AI summary with key points" loading="lazy"></a></div>
+    </details>
     <details>
       <summary><h3>Game Stat Monitor</h3><span class="plus" aria-hidden="true"></span></summary>
       <div class="body pic"><div><p>A Windows app that shows FPS, frame times, temperatures and load on a second screen or as an overlay. It opens when a game starts, and it also records gameplay and runs benchmarks. An experimental Android app turns a phone into the second screen.</p><ul class="tags"><li>Rust</li><li>egui</li><li>Windows API</li><li>GitHub Actions</li></ul><a class="gl" href="https://github.com/sravannotshravan/GameStatMonitor" target="_blank" rel="noopener">View on GitHub</a></div><a class="shot" href="https://github.com/sravannotshravan/GameStatMonitor" target="_blank" rel="noopener"><img src="gamestat.jpg" width="1200" height="750" alt="The Game Stat Monitor dashboard showing FPS, frame times, GPU and CPU load, temperatures and memory" loading="lazy"></a></div>
@@ -600,10 +610,10 @@ button.btn{font:inherit;font-weight:700;color:#000;cursor:pointer}
 <section id="code"><div class="wrap codegrid">
   <div class="codetxt">
     <h2>On GitHub</h2>
-    <p class="codep">34 repositories, from robots to desktop apps. Tap a tile to jump to the project.</p>
+    <p class="codep">35 repositories, from robots to AI agents. Tap a tile to jump to the project.</p>
     <div class="cta"><a class="btn solid" href="https://github.com/sravannotshravan?tab=repositories" target="_blank" rel="noopener">All repositories</a><a class="btn" href="https://www.linkedin.com/in/sravan-kowsik-g/" target="_blank" rel="noopener" style="background:#fff">LinkedIn</a></div>
   </div>
-  <div class="gal" aria-label="My projects"><div class="gal-col up"><div class="gal-track"><div class="gal-set"><a class="gt" href="#work" data-go="agrisight"><img src="agrisight.jpg" alt="The AgriSight robot" loading="lazy"><span class="tx"><b>AgriSight</b><i>Patent in progress</i></span></a><a class="gt" href="#work" data-go="Student Dropout Predictor"><span class="tx"><b>Student Dropout Predictor</b><i>Flask, React</i></span></a><a class="gt" href="#work" data-go="Pi Gesture Detection"><span class="tx"><b>Pi Gesture Detection</b><i>MediaPipe</i></span></a><a class="gt" href="#work" data-go="BeetleBot"><span class="tx"><b>BeetleBot</b><i>ROS 2</i></span></a></div><div class="gal-set gal-dup" aria-hidden="true"><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="agrisight"><img src="agrisight.jpg" alt="The AgriSight robot" loading="lazy"><span class="tx"><b>AgriSight</b><i>Patent in progress</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Student Dropout Predictor"><span class="tx"><b>Student Dropout Predictor</b><i>Flask, React</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Pi Gesture Detection"><span class="tx"><b>Pi Gesture Detection</b><i>MediaPipe</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="BeetleBot"><span class="tx"><b>BeetleBot</b><i>ROS 2</i></span></a></div></div></div><div class="gal-col down"><div class="gal-track"><div class="gal-set"><a class="gt" href="#work" data-go="6-DOF Pick and Place Arm"><img src="arm.jpg" alt="The 6-DOF robotic arm" loading="lazy"><span class="tx"><b>6-DOF Pick and Place Arm</b><i>Arduino</i></span></a><a class="gt" href="#work" data-go="Ethical Exam Proctoring"><span class="tx"><b>Ethical Exam Proctoring</b><i>Python, OpenCV</i></span></a><a class="gt" href="#work" data-go="Emberline"><span class="tx"><b>Emberline</b><i>Flask, AWS</i></span></a><a class="gt" href="#work" data-go="Drone Payload Balancer"><span class="tx"><b>Drone Payload Balancer</b><i>Unreal Engine 5</i></span></a></div><div class="gal-set gal-dup" aria-hidden="true"><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="6-DOF Pick and Place Arm"><img src="arm.jpg" alt="The 6-DOF robotic arm" loading="lazy"><span class="tx"><b>6-DOF Pick and Place Arm</b><i>Arduino</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Ethical Exam Proctoring"><span class="tx"><b>Ethical Exam Proctoring</b><i>Python, OpenCV</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Emberline"><span class="tx"><b>Emberline</b><i>Flask, AWS</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Drone Payload Balancer"><span class="tx"><b>Drone Payload Balancer</b><i>Unreal Engine 5</i></span></a></div></div></div><div class="gal-col up"><div class="gal-track"><div class="gal-set"><a class="gt" href="#work" data-go="charcha"><img src="charcha.jpg" alt="CharchaNotes transcript and summary" loading="lazy"><span class="tx"><b>CharchaNotes</b><i>Local-first AI</i></span></a><a class="gt" href="#work" data-go="Ball Balancer Drone"><span class="tx"><b>Ball Balancer Drone</b><i>JavaScript</i></span></a><a class="gt" href="#work" data-go="Game Stat Monitor"><img src="gamestat.jpg" alt="The Game Stat Monitor dashboard" loading="lazy"><span class="tx"><b>Game Stat Monitor</b><i>Rust</i></span></a><a class="gt" href="#work" data-go="Recruitment ATS"><span class="tx"><b>Recruitment ATS</b><i>PWA</i></span></a><a class="gt" href="#work" data-go="Autonomous 4WD Mapping Rover"><span class="tx"><b>Autonomous 4WD Rover</b><i>Raspberry Pi</i></span></a></div><div class="gal-set gal-dup" aria-hidden="true"><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="charcha"><img src="charcha.jpg" alt="CharchaNotes transcript and summary" loading="lazy"><span class="tx"><b>CharchaNotes</b><i>Local-first AI</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Ball Balancer Drone"><span class="tx"><b>Ball Balancer Drone</b><i>JavaScript</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Game Stat Monitor"><img src="gamestat.jpg" alt="The Game Stat Monitor dashboard" loading="lazy"><span class="tx"><b>Game Stat Monitor</b><i>Rust</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Recruitment ATS"><span class="tx"><b>Recruitment ATS</b><i>PWA</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Autonomous 4WD Mapping Rover"><span class="tx"><b>Autonomous 4WD Rover</b><i>Raspberry Pi</i></span></a></div></div></div></div>
+  <div class="gal" aria-label="My projects"><div class="gal-col up"><div class="gal-track"><div class="gal-set"><a class="gt" href="#work" data-go="agrisight"><img src="agrisight.jpg" alt="The AgriSight robot" loading="lazy"><span class="tx"><b>AgriSight</b><i>Patent in progress</i></span></a><a class="gt" href="#work" data-go="Student Dropout Predictor"><span class="tx"><b>Student Dropout Predictor</b><i>Flask, React</i></span></a><a class="gt" href="#work" data-go="juno"><img src="juno.jpg" alt="Juno, a private AI assistant" loading="lazy"><span class="tx"><b>Juno</b><i>Local AI agent</i></span></a><a class="gt" href="#work" data-go="Pi Gesture Detection"><span class="tx"><b>Pi Gesture Detection</b><i>MediaPipe</i></span></a><a class="gt" href="#work" data-go="BeetleBot"><span class="tx"><b>BeetleBot</b><i>ROS 2</i></span></a></div><div class="gal-set gal-dup" aria-hidden="true"><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="agrisight"><img src="agrisight.jpg" alt="The AgriSight robot" loading="lazy"><span class="tx"><b>AgriSight</b><i>Patent in progress</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Student Dropout Predictor"><span class="tx"><b>Student Dropout Predictor</b><i>Flask, React</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="juno"><img src="juno.jpg" alt="Juno, a private AI assistant" loading="lazy"><span class="tx"><b>Juno</b><i>Local AI agent</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Pi Gesture Detection"><span class="tx"><b>Pi Gesture Detection</b><i>MediaPipe</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="BeetleBot"><span class="tx"><b>BeetleBot</b><i>ROS 2</i></span></a></div></div></div><div class="gal-col down"><div class="gal-track"><div class="gal-set"><a class="gt" href="#work" data-go="6-DOF Pick and Place Arm"><img src="arm.jpg" alt="The 6-DOF robotic arm" loading="lazy"><span class="tx"><b>6-DOF Pick and Place Arm</b><i>Arduino</i></span></a><a class="gt" href="#work" data-go="Ethical Exam Proctoring"><span class="tx"><b>Ethical Exam Proctoring</b><i>Python, OpenCV</i></span></a><a class="gt" href="#work" data-go="Emberline"><span class="tx"><b>Emberline</b><i>Flask, AWS</i></span></a><a class="gt" href="#work" data-go="Drone Payload Balancer"><span class="tx"><b>Drone Payload Balancer</b><i>Unreal Engine 5</i></span></a></div><div class="gal-set gal-dup" aria-hidden="true"><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="6-DOF Pick and Place Arm"><img src="arm.jpg" alt="The 6-DOF robotic arm" loading="lazy"><span class="tx"><b>6-DOF Pick and Place Arm</b><i>Arduino</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Ethical Exam Proctoring"><span class="tx"><b>Ethical Exam Proctoring</b><i>Python, OpenCV</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Emberline"><span class="tx"><b>Emberline</b><i>Flask, AWS</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Drone Payload Balancer"><span class="tx"><b>Drone Payload Balancer</b><i>Unreal Engine 5</i></span></a></div></div></div><div class="gal-col up"><div class="gal-track"><div class="gal-set"><a class="gt" href="#work" data-go="CharchaNotes"><img src="charcha.jpg" alt="CharchaNotes transcript and summary" loading="lazy"><span class="tx"><b>CharchaNotes</b><i>Local-first AI</i></span></a><a class="gt" href="#work" data-go="Ball Balancer Drone"><span class="tx"><b>Ball Balancer Drone</b><i>JavaScript</i></span></a><a class="gt" href="#work" data-go="Game Stat Monitor"><img src="gamestat.jpg" alt="The Game Stat Monitor dashboard" loading="lazy"><span class="tx"><b>Game Stat Monitor</b><i>Rust</i></span></a><a class="gt" href="#work" data-go="Recruitment ATS"><span class="tx"><b>Recruitment ATS</b><i>PWA</i></span></a><a class="gt" href="#work" data-go="Autonomous 4WD Mapping Rover"><span class="tx"><b>Autonomous 4WD Rover</b><i>Raspberry Pi</i></span></a></div><div class="gal-set gal-dup" aria-hidden="true"><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="CharchaNotes"><img src="charcha.jpg" alt="CharchaNotes transcript and summary" loading="lazy"><span class="tx"><b>CharchaNotes</b><i>Local-first AI</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Ball Balancer Drone"><span class="tx"><b>Ball Balancer Drone</b><i>JavaScript</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Game Stat Monitor"><img src="gamestat.jpg" alt="The Game Stat Monitor dashboard" loading="lazy"><span class="tx"><b>Game Stat Monitor</b><i>Rust</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Recruitment ATS"><span class="tx"><b>Recruitment ATS</b><i>PWA</i></span></a><a class="gt" tabindex="-1" aria-hidden="true" href="#work" data-go="Autonomous 4WD Mapping Rover"><span class="tx"><b>Autonomous 4WD Rover</b><i>Raspberry Pi</i></span></a></div></div></div></div>
 </div></section>
 
 <section id="experience"><div class="wrap">
@@ -659,7 +669,7 @@ button.btn{font:inherit;font-weight:700;color:#000;cursor:pointer}
   </ul>
 </div></section>
 </main>
-<footer>&copy; 2026 Sravan Kowsik Gonuguntla. All rights reserved.</footer>
+<footer>&copy; 2027 Sravan Kowsik Gonuguntla. All rights reserved.</footer>
 
 <script>
 (() => {
@@ -861,7 +871,7 @@ document.querySelectorAll("[data-go]").forEach(function(t){
  t.addEventListener("click",function(e){
   var key=t.dataset.go,el=null;
   if(key==="agrisight")el=document.querySelector(".f-agri");
-  else if(key==="charcha")el=document.querySelector(".f-charcha");
+  else if(key==="juno")el=document.querySelector(".f-juno");
   else{el=[].slice.call(document.querySelectorAll(".proj details")).filter(function(d){return d.querySelector("summary h3").textContent.trim()===key})[0];if(el)el.open=true}
   if(!el)return;
   e.preventDefault();
